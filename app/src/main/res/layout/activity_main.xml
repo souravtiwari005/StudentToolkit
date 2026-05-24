@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#EEF2F5"
+    android:gravity="center"
+    android:weightSum="1"
+    android:padding="20dp">
+
+    <ImageView
+        android:layout_width="189dp"
+        android:layout_height="208dp"
+        android:layout_gravity="center"
+        android:src="@drawable/logo" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="STUDENT TOOLKIT"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:textColor="#1F1F1F"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Simple MultiView Utility App"
+        android:textAlignment="center"
+        android:textColor="#555555"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/evenCard"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:text="Even Odd Checker"
+        android:textSize="20sp"
+        android:backgroundTint="#264653"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/factCard"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:text="Factorial Finder"
+        android:textSize="20sp"
+        android:backgroundTint="#264653"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/calCard"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:text="Calculator"
+        android:textSize="20sp"
+        android:backgroundTint="#264653"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
